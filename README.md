@@ -1,4 +1,4 @@
-### Merhaba, ben Yasin Efe ASLAN 👋
+### Merhaba, ben Yasin 👋
 
 Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi pratikle birleştirmeyi seviyorum; şu sıralar farklı alanlarda çalışan ürünler geliştirerek kendimi ilerletmeye odaklanıyorum.
 
@@ -17,7 +17,7 @@ Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi p
 ### İletişim
 
 <p align="left">
-  <a href="https://linkedin.com/in/aslanyasinefe" target="_blank">
+  <a href="https://www.linkedin.com/in/yasin-efe-aslan-055474379" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:aslanyasinefe@gmail.com">
