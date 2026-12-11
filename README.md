@@ -20,7 +20,7 @@ Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi p
   <a href="https://www.linkedin.com/in/yasin-efe-aslan-055474379" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:aslanyasinefe@gmail.com">
+  <a href="mailto:aslanefeyasin@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
