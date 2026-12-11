@@ -4,9 +4,9 @@ Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi p
 
 ### Projeler
 
-- **[SaaS Aracı Adı](https://github.com/Aslanyasinefe/repo-adi)** — *Aracın çözdüğü problemi anlatan tek cümlelik kısa açıklama.*
-- **[Bulmaca Oyunu Adı](https://github.com/Aslanyasinefe/repo-adi)** — *Oyunun temel mantığını veya öne çıkan yanını anlatan tek cümlelik açıklama.*
-- **[Denizli Büyükşehir Belediyesi Simülasyonu](https://github.com/Aslanyasinefe/repo-adi)** — Daha önce geliştirdiğim, belediye süreçlerini ve şehir yönetimini konu alan Android simülasyon uygulaması. ([APK İndir](https://github.com/Aslanyasinefe/repo-adi/releases/latest))
+- **[SaaS Aracı Adı](https://github.com/aslanyasinefe/repo-adi)** — *Aracın çözdüğü problemi anlatan tek cümlelik kısa açıklama.*
+- **[Bulmaca Oyunu Adı](https://github.com/aslanyasinefe/repo-adi)** — *Oyunun temel mantığını veya öne çıkan yanını anlatan tek cümlelik açıklama.*
+- **[Belediye Başkanı Simülasyonu - Denizli](https://github.com/aslanyasinefe/Belediye-Baskani-Simulasyonu-Denizli)** — Denizli Büyükşehir Belediyesi'ni konu alan, şehir yönetimi ve belediye hizmetleri odağında geliştirdiğim Android simülasyon oyunu. ([APK İndir](https://github.com/aslanyasinefe/Belediye-Baskani-Simulasyonu-Denizli/releases/latest))
 
 ### Odaklandığım Alanlar
 
@@ -28,5 +28,5 @@ Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi p
 ### GitHub İstatistikleri
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aslanyasinefe&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Yasin GitHub İstatistikleri" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aslanyasinefe&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Yasin GitHub İstatistikleri" />
 </p>
