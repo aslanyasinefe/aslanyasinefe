@@ -1,4 +1,4 @@
-### Merhaba, ben Yasin 👋
+### Merhaba, ben Yasin Efe ASLAN 👋
 
 Ege Üniversitesi'nde **Yapay Zekâ ve Veri Mühendisliği** okuyorum. Teoriyi pratikle birleştirmeyi seviyorum; şu sıralar farklı alanlarda çalışan ürünler geliştirerek kendimi ilerletmeye odaklanıyorum.
 
